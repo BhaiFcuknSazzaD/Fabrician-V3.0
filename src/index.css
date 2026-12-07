@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    --font-bengali: 'Noto Sans Bengali', sans-serif;
+    --font-fariza: 'Actor', 'Plus Jakarta Sans', system-ui, sans-serif;
+    --color-obsidian: #09090b;
+    --color-charcoal: #171719;
+    --color-ivory: #f5f2eb;
+    --color-stone: #d8d3c9;
+    --color-gold: #b69a60;
+    --color-gold-light: #d5ba80;
+    --color-graphite: #77777d;
+    --color-violet: #756bff;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-obsidian);
+    color: var(--color-ivory);
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-luxury {
+  font-family: var(--font-serif);
+}
+
+.font-sans-modern {
+  font-family: var(--font-sans);
+}
+
+.font-bengali {
+  font-family: var(--font-bengali);
+}
+
+/* Jamdani-inspired subtle geometric weave watermark pattern */
+.bg-jamdani-pattern {
+  background-image: radial-gradient(rgba(182, 154, 96, 0.08) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 24px 24px, 48px 48px;
+}
+
+/* Fariza's Territory Brand Book geometric dot weave over Chalk White #F0F2F5 */
+.bg-fariza-lattice {
+  background-image: radial-gradient(rgba(8, 102, 255, 0.055) 1.2px, transparent 1.2px),
+    radial-gradient(rgba(49, 162, 76, 0.045) 1.2px, transparent 1.2px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.font-fariza {
+  font-family: var(--font-fariza);
+}
+
+.font-fariza-display {
+  font-family: 'Actor', 'Cormorant Garamond', sans-serif;
+}
+
+/* StarKiT Brand Book typography (Afacad Flux + geometric Arabic) & monochrome #170000/#FFFFFF grids */
+.font-starkit {
+  font-family: 'Afacad Flux', 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-starkit-arabic {
+  font-family: 'Readex Pro', 'Noto Sans Arabic', sans-serif;
+}
+
+.font-starkit-tech {
+  font-family: 'Afacad Flux', 'Space Grotesk', sans-serif;
+}
+
+.bg-starkit-grid-dark {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-starkit-grid-light {
+  background-image: radial-gradient(rgba(23, 0, 0, 0.1) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Subtle fabric thread line divider */
+.thread-line {
+  background: linear-gradient(90deg, transparent 0%, rgba(182, 154, 96, 0.35) 50%, transparent 100%);
+  height: 1px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn,
+.animate-fade-in {
+  animation: fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Hide scrollbars cleanly on horizontal tab strips */
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar,
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom scrollbar for lookbook and drawer */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b69a60;
+}
